@@ -1,0 +1,1014 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7fbfb;
+    color: #172b3a;
+    line-height: 1.6;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* Main reusable container */
+
+.container {
+    width: 92%;
+    max-width: 1120px;
+    margin: auto;
+}
+
+
+/* =====================================================
+   2. TOP INFORMATION BAR
+   ===================================================== */
+
+.topbar {
+    background-color: #172b3a;
+    color: white;
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+
+.topbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+
+/* =====================================================
+   3. NAVIGATION BAR
+   ===================================================== */
+
+.navbar {
+    background-color: white;
+    border-bottom: 1px solid #dce9ea;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+
+.nav-inner {
+    min-height: 76px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Logo */
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #168b8b;
+}
+
+
+.logo span {
+    color: #172b3a;
+}
+
+
+/* Navigation links */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+
+.nav-links a {
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+
+.nav-links a:hover {
+    color: #168b8b;
+}
+
+
+.nav-links a.active {
+    color: #168b8b;
+}
+
+
+/* =====================================================
+   4. BUTTONS
+   ===================================================== */
+
+.btn {
+    display: inline-block;
+
+    background-color: #168b8b;
+    color: white;
+
+    border: none;
+    border-radius: 9px;
+
+    padding: 12px 20px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.btn:hover {
+    background-color: #116d70;
+    transform: translateY(-2px);
+}
+
+
+.btn-outline {
+    background-color: white;
+    color: #168b8b;
+
+    border: 1px solid #168b8b;
+}
+
+
+.btn-outline:hover {
+    background-color: #168b8b;
+    color: white;
+}
+
+
+/* =====================================================
+   5. HERO SECTION
+   ===================================================== */
+
+.hero {
+    padding: 70px 0;
+
+    background: linear-gradient(
+        135deg,
+        #eefafa,
+        #ffffff
+    );
+}
+
+
+.hero-grid {
+    display: grid;
+
+    grid-template-columns: 1.05fr 0.95fr;
+
+    align-items: center;
+
+    gap: 45px;
+}
+
+
+/* Small heading */
+
+.eyebrow {
+    color: #168b8b;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1.5px;
+
+    font-size: 13px;
+
+    margin-bottom: 12px;
+}
+
+
+/* Main heading */
+
+.hero h1 {
+    font-size: 52px;
+
+    line-height: 1.1;
+
+    margin-bottom: 18px;
+}
+
+
+.hero p {
+    color: #64748b;
+
+    font-size: 18px;
+
+    max-width: 590px;
+
+    margin-bottom: 25px;
+}
+
+
+/* Hero buttons */
+
+.hero-actions {
+    display: flex;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+
+/* Hero image */
+
+.hero-img {
+    background-color: #eaf7f7;
+
+    border-radius: 25px;
+
+    padding: 20px;
+
+    box-shadow: 0 12px 30px rgba(23, 43, 58, 0.08);
+}
+
+
+/* =====================================================
+   6. GENERAL SECTION
+   ===================================================== */
+
+.section {
+    padding: 70px 0;
+}
+
+
+/* Section heading */
+
+.section-head {
+    text-align: center;
+
+    margin-bottom: 38px;
+}
+
+
+.section-head h2 {
+    font-size: 34px;
+
+    margin-bottom: 8px;
+}
+
+
+.section-head p {
+    color: #64748b;
+}
+
+
+/* =====================================================
+   7. CARDS
+   ===================================================== */
+
+.cards {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 22px;
+}
+
+
+.card {
+    background-color: white;
+
+    border: 1px solid #dce9ea;
+
+    border-radius: 16px;
+
+    padding: 26px;
+
+    box-shadow: 0 12px 30px rgba(23, 43, 58, 0.08);
+
+    transition: 0.3s;
+}
+
+
+.card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 18px 35px rgba(23, 43, 58, 0.12);
+}
+
+
+.card h3 {
+    margin-bottom: 8px;
+}
+
+
+.card p {
+    color: #64748b;
+
+    font-size: 15px;
+}
+
+
+/* Card icon */
+
+.icon {
+    width: 52px;
+    height: 52px;
+
+    border-radius: 13px;
+
+    background-color: #e8f7f6;
+
+    display: grid;
+
+    place-items: center;
+
+    color: #168b8b;
+
+    font-size: 25px;
+
+    margin-bottom: 16px;
+}
+
+
+/* =====================================================
+   8. STATISTICS SECTION
+   ===================================================== */
+
+.stats {
+    background-color: #172b3a;
+
+    color: white;
+}
+
+
+.stats-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+    text-align: center;
+}
+
+
+.stat h3 {
+    font-size: 34px;
+
+    margin-bottom: 3px;
+}
+
+
+.stat p {
+    opacity: 0.75;
+}
+
+
+/* =====================================================
+   9. DOCTORS
+   ===================================================== */
+
+.doctors {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+
+.doctor-card {
+    background-color: white;
+
+    border: 1px solid #dce9ea;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    box-shadow: 0 12px 30px rgba(23, 43, 58, 0.08);
+
+    transition: 0.3s;
+}
+
+
+.doctor-card:hover {
+    transform: translateY(-5px);
+}
+
+
+.doctor-card img {
+    width: 100%;
+
+    background-color: #eefafa;
+}
+
+
+.doctor-card .content {
+    padding: 18px;
+}
+
+
+.doctor-card h3 {
+    margin-bottom: 5px;
+}
+
+
+.doctor-card p {
+    color: #168b8b;
+
+    font-weight: 700;
+
+    font-size: 14px;
+
+    margin-bottom: 10px;
+}
+
+
+/* Experience badge */
+
+.badge {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    background-color: #e8f7f6;
+
+    color: #168b8b;
+
+    font-size: 12px;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   10. CALL TO ACTION
+   ===================================================== */
+
+.cta {
+    background-color: #168b8b;
+
+    color: white;
+
+    border-radius: 22px;
+
+    padding: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+.cta h2 {
+    margin-bottom: 5px;
+}
+
+
+.cta p {
+    opacity: 0.9;
+}
+
+
+.cta .btn {
+    background-color: white;
+
+    color: #168b8b;
+}
+
+
+.cta .btn:hover {
+    background-color: #f1ffff;
+}
+
+
+/* =====================================================
+   11. PAGE HEADER
+   ===================================================== */
+
+.page-header {
+    padding: 55px 0;
+
+    background-color: #e8f7f6;
+
+    text-align: center;
+}
+
+
+.page-header h1 {
+    font-size: 42px;
+
+    margin-bottom: 8px;
+}
+
+
+.page-header p {
+    color: #64748b;
+}
+
+
+/* =====================================================
+   12. APPOINTMENT / CONTACT FORM
+   ===================================================== */
+
+.form-wrap {
+    max-width: 850px;
+
+    margin: auto;
+
+    background-color: white;
+
+    padding: 32px;
+
+    border: 1px solid #dce9ea;
+
+    border-radius: 18px;
+
+    box-shadow: 0 12px 30px rgba(23, 43, 58, 0.08);
+}
+
+
+/* Form grid */
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 18px;
+}
+
+
+/* Form field */
+
+.field {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+
+/* Full width field */
+
+.field.full {
+    grid-column: 1 / -1;
+}
+
+
+/* Labels */
+
+label {
+    font-weight: 700;
+
+    font-size: 14px;
+}
+
+
+/* Input, Select and Textarea */
+
+input,
+select,
+textarea {
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid #cddfe1;
+
+    border-radius: 9px;
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    outline: none;
+
+    background-color: white;
+
+    transition: 0.3s;
+}
+
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #168b8b;
+
+    box-shadow: 0 0 0 3px rgba(22, 139, 139, 0.1);
+}
+
+
+textarea {
+    min-height: 130px;
+
+    resize: vertical;
+}
+
+
+/* =====================================================
+   13. NOTICE BOX
+   ===================================================== */
+
+.notice {
+    padding: 14px 18px;
+
+    background-color: #fff8df;
+
+    border-left: 4px solid #e7b82b;
+
+    border-radius: 8px;
+
+    margin-bottom: 20px;
+
+    color: #705d1a;
+}
+
+
+/* =====================================================
+   14. ABOUT PAGE
+   ===================================================== */
+
+.about-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 40px;
+
+    align-items: center;
+}
+
+
+.about-img {
+    background-color: #eaf7f7;
+
+    border-radius: 20px;
+
+    padding: 20px;
+}
+
+
+/* About list */
+
+.list {
+    list-style: none;
+
+    display: grid;
+
+    gap: 12px;
+
+    margin: 20px 0;
+}
+
+
+.list li::before {
+    content: "✓";
+
+    color: #168b8b;
+
+    font-weight: bold;
+
+    margin-right: 10px;
+}
+
+
+/* =====================================================
+   15. CONTACT PAGE
+   ===================================================== */
+
+.contact-grid {
+    display: grid;
+
+    grid-template-columns: 0.8fr 1.2fr;
+
+    gap: 25px;
+}
+
+
+.info-list {
+    display: grid;
+
+    gap: 15px;
+}
+
+
+.info-item {
+    background-color: white;
+
+    border: 1px solid #dce9ea;
+
+    border-radius: 13px;
+
+    padding: 18px;
+
+    box-shadow: 0 8px 20px rgba(23, 43, 58, 0.05);
+}
+
+
+.info-item strong {
+    display: block;
+
+    margin-bottom: 3px;
+}
+
+
+.info-item span {
+    color: #64748b;
+}
+
+
+/* =====================================================
+   16. FOOTER
+   ===================================================== */
+
+footer {
+    background-color: #132634;
+
+    color: #dce8ed;
+
+    padding: 45px 0 20px;
+
+    margin-top: 40px;
+}
+
+
+.footer-grid {
+    display: grid;
+
+    grid-template-columns: 1.3fr 1fr 1fr;
+
+    gap: 30px;
+}
+
+
+.footer-grid h3 {
+    color: white;
+
+    margin-bottom: 12px;
+}
+
+
+.footer-grid p,
+.footer-grid a {
+    color: #b8cbd3;
+
+    font-size: 14px;
+}
+
+
+/* Footer links */
+
+.footer-links {
+    display: grid;
+
+    gap: 7px;
+}
+
+
+.footer-links a:hover {
+    color: white;
+}
+
+
+/* Copyright */
+
+.copyright {
+    border-top: 1px solid #29404e;
+
+    margin-top: 30px;
+
+    padding-top: 18px;
+
+    text-align: center;
+
+    color: #9bb0ba;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   17. RESPONSIVE DESIGN - TABLET
+   ===================================================== */
+
+@media (max-width: 850px) {
+
+
+    /* Navigation */
+
+    .nav-links {
+        gap: 12px;
+    }
+
+
+    .nav-links a:not(.btn) {
+        display: none;
+    }
+
+
+    /* Hero */
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* About */
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Contact */
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Hero heading */
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+
+    /* Cards */
+
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    /* Doctors */
+
+    .doctors {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    /* Statistics */
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    /* Footer */
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+/* =====================================================
+   18. RESPONSIVE DESIGN - MOBILE
+   ===================================================== */
+
+@media (max-width: 560px) {
+
+
+    /* Top bar */
+
+    .topbar .container {
+        justify-content: center;
+
+        text-align: center;
+    }
+
+
+    /* Navigation */
+
+    .nav-inner {
+        min-height: 66px;
+    }
+
+
+    .logo {
+        font-size: 21px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        padding: 45px 0;
+    }
+
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+
+    /* Sections */
+
+    .section {
+        padding: 50px 0;
+    }
+
+
+    .section-head h2 {
+        font-size: 28px;
+    }
+
+
+    /* Page header */
+
+    .page-header h1 {
+        font-size: 32px;
+    }
+
+
+    /* Cards */
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Doctors */
+
+    .doctors {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Statistics */
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Form */
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .field.full {
+        grid-column: auto;
+    }
+
+
+    /* CTA */
+
+    .cta {
+        padding: 28px;
+
+        display: block;
+    }
+
+
+    .cta .btn {
+        margin-top: 15px;
+    }
+
+
+    /* Footer */
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

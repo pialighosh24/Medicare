@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Book Appointment | MediCare+</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= TOP BAR ================= -->
+
+    <div class="topbar">
+
+        <div class="container">
+
+            <span>
+                24/7 Emergency Support: +91 98765 43210
+            </span>
+
+            <span>
+                Mon-Sat: 8:00 AM -8:00 PM
+            </span>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================= NAVIGATION BAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="container nav-inner">
+
+
+            <!-- Logo -->
+
+            <a href="index.html"
+               class="logo">
+
+                MediCare<span>+</span>
+
+            </a>
+
+
+
+            <!-- Navigation Links -->
+
+            <div class="nav-links">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="doctors.html">
+                    Doctors
+                </a>
+
+                <a href="services.html">
+                    Services
+                </a>
+
+                <a href="appointment.html"
+                   class="active">
+
+                    Appointment
+
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a href="appointment.html"
+                   class="btn">
+
+                    Book Now
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main>
+
+
+        <!-- PAGE HEADER -->
+
+        <section class="page-header">
+
+            <div class="container">
+
+                <h1>
+                    Book an Appointment
+                </h1>
+
+                <p>
+                    Choose your preferred doctor, date and
+                    consultation time.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= APPOINTMENT SECTION ================= -->
+
+        <section class="section">
+
+            <div class="container">
+
+
+                <div class="form-wrap">
+
+
+                    <!-- Important Notice -->
+
+                    <div class="notice">
+
+                        <strong>
+                            Appointment Information:
+                        </strong>
+
+                        Please provide accurate information
+                        while filling out this form.
+
+                    </div>
+
+
+
+                    <!-- Appointment Form -->
+
+                    <form action="#"
+                          method="post">
+
+
+                        <div class="form-grid">
+
+
+                            <!-- FULL NAME -->
+
+                            <div class="field">
+
+                                <label for="name">
+                                    Full Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder="Enter your full name"
+                                    required>
+
+                            </div>
+
+
+
+                            <!-- PHONE -->
+
+                            <div class="field">
+
+                                <label for="phone">
+                                    Phone Number
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="+91 XXXXX XXXXX"
+                                    required>
+
+                            </div>
+
+
+
+                            <!-- EMAIL -->
+
+                            <div class="field">
+
+                                <label for="email">
+                                    Email Address
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="example@email.com"
+                                    required>
+
+                            </div>
+
+
+
+                            <!-- DEPARTMENT -->
+
+                            <div class="field">
+
+                                <label for="department">
+                                    Select Department
+                                </label>
+
+                                <select
+                                    id="department"
+                                    name="department"
+                                    required>
+
+                                    <option value="">
+                                        Select Department
+                                    </option>
+
+                                    <option value="cardiology">
+                                        Cardiology
+                                    </option>
+
+                                    <option value="neurology">
+                                        Neurology
+                                    </option>
+
+                                    <option value="pediatrics">
+                                        Pediatrics
+                                    </option>
+
+                                    <option value="orthopedics">
+                                        Orthopedics
+                                    </option>
+
+                                    <option value="dental">
+                                        Dental Care
+                                    </option>
+
+                                    <option value="diagnostics">
+                                        Diagnostics
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+
+                            <!-- DOCTOR -->
+
+                            <div class="field">
+
+                                <label for="doctor">
+                                    Preferred Doctor
+                                </label>
+
+                                <select
+                                    id="doctor"
+                                    name="doctor">
+
+                                    <option value="">
+                                        Select Doctor
+                                    </option>
+
+                                    <option value="ananya">
+                                        Dr. Ananya Sen
+                                    </option>
+
+                                    <option value="rahul">
+                                        Dr. Rahul Das
+                                    </option>
+
+                                    <option value="meera">
+                                        Dr. Meera Roy
+                                    </option>
+
+                                    <option value="arjun">
+                                        Dr. Arjun Bose
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+
+                            <!-- DATE -->
+
+                            <div class="field">
+
+                                <label for="date">
+                                    Preferred Date
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="date"
+                                    name="date"
+                                    required>
+
+                            </div>
+
+
+
+                            <!-- TIME -->
+
+                            <div class="field">
+
+                                <label for="time">
+                                    Preferred Time
+                                </label>
+
+                                <select
+                                    id="time"
+                                    name="time"
+                                    required>
+
+                                    <option value="">
+                                        Select Time
+                                    </option>
+
+                                    <option value="09:00">
+                                        09:00 AM
+                                    </option>
+
+                                    <option value="11:00">
+                                        11:00 AM
+                                    </option>
+
+                                    <option value="13:00">
+                                        01:00 PM
+                                    </option>
+
+                                    <option value="16:00">
+                                        04:00 PM
+                                    </option>
+
+                                    <option value="18:00">
+                                        06:00 PM
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+
+                            <!-- APPOINTMENT TYPE -->
+
+                            <div class="field">
+
+                                <label for="type">
+                                    Appointment Type
+                                </label>
+
+                                <select
+                                    id="type"
+                                    name="type">
+
+                                    <option value="in-person">
+                                        In-person Consultation
+                                    </option>
+
+                                    <option value="online">
+                                        Online Consultation
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+
+                            <!-- MESSAGE -->
+
+                            <div class="field full">
+
+                                <label for="message">
+                                    Reason for Visit
+                                </label>
+
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    placeholder="Briefly describe the reason for your visit">
+                                </textarea>
+
+                            </div>
+
+
+
+                            <!-- BUTTON -->
+
+                            <div class="field full">
+
+                                <button
+                                    type="submit"
+                                    class="btn">
+
+                                    Submit Appointment Request
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= APPOINTMENT INFORMATION ================= -->
+
+        <section class="section">
+
+            <div class="container">
+
+
+                <div class="section-head">
+
+                    <h2>
+                        Before Your Appointment
+                    </h2>
+
+                    <p>
+                        A few simple things to keep in mind.
+                    </p>
+
+                </div>
+
+
+
+                <div class="cards">
+
+
+                    <!-- CARD 1 -->
+
+                    <div class="card">
+
+                        
+                        <h3>
+                            Arrive Early
+                        </h3>
+
+                        <p>
+                            Please arrive a few minutes before
+                            your scheduled appointment time.
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- CARD 2 -->
+
+                    <div class="card">
+
+                       
+                        <h3>
+                            Bring Documents
+                        </h3>
+
+                        <p>
+                            Keep your previous medical reports
+                            and relevant documents available.
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- CARD 3 -->
+
+                    <div class="card">
+
+                        
+
+                        <h3>
+                            Need Help?
+                        </h3>
+
+                        <p>
+                            Contact our support team if you need
+                            assistance with your appointment.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container footer-grid">
+
+
+            <!-- About -->
+
+            <div>
+
+                <h3>
+                    MediCare+
+                </h3>
+
+                <p>
+                    A professional healthcare appointment
+                    website created using HTML and CSS.
+                </p>
+
+            </div>
+
+
+
+            <!-- Quick Links -->
+
+            <div>
+
+                <h3>
+                    Quick Links
+                </h3>
+
+
+                <div class="footer-links">
+
+                    <a href="index.html">
+                        Home
+                    </a>
+
+                    <a href="doctors.html">
+                        Doctors
+                    </a>
+
+                    <a href="services.html">
+                        Services
+                    </a>
+
+                    <a href="appointment.html">
+                        Appointment
+                    </a>
+
+                    <a href="about.html">
+                        About
+                    </a>
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Contact -->
+
+            <div>
+
+                <h3>
+                    Contact
+                </h3>
+
+                <p>
+                    Main Road, chandrakona, West Bengal
+                </p>
+
+                <p>
+                     +91 98765 43210
+                </p>
+
+                <p>
+                    info@medicareplus.example
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
